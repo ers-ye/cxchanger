@@ -69,8 +69,10 @@ English language readme is available [here](./EN-translation/README-EN.md)
 - 2510轴流风扇
 - 欧姆龙微动开关
 - 10×2（宽×厚）自粘耐热硅胶条
-#### CNC版
-见bom表
+#### CNC版（11.20 版本）
+11.20 版的 CNC 加工件及配套采购零件见 [11.20 版零件 BOM](./热端换色零件BOM_11.20.md) 和 [原始 Excel 采购表](./热端换色零件BOM_11.20.xlsx)。
+
+BOM 中列出的 CNC 加工件包括 R2 张紧器、AB 电机座、XY 连接件、Z 座、CAN 支架及 6.11 风道支架等。请按机器型号和实际改装选配，并以 BOM 与对应图纸核对规格、数量。
 
 ## 安装与配置指南
 
